@@ -14,9 +14,6 @@ background:linear-gradient(-45deg,#ff4f7a,#ff7eb3,#ff9a9e,#fbc2eb,#a18cd1);
 background-size:400% 400%;
 animation:Bg 10s ease infinite;
 }
-
-/* CARD */
-
 .card{
 position:relative;
 
@@ -40,14 +37,10 @@ animation:float 4s ease-in-out infinite;
 
 overflow:hidden;
 }
-
-/* animated border */
-
 .card::before{
 content:"";
 position:absolute;
 inset:-2px;
-
 background:linear-gradient(
 45deg,
 #ff4f7a,
@@ -56,16 +49,12 @@ background:linear-gradient(
 #ff7eb3,
 #ff4f7a
 );
-
 background-size:300%;
 animation:borderGlow 6s linear infinite;
 
 z-index:-1;
 border-radius:22px;
 }
-
-/* HEADING */
-
 h1{
 margin-bottom:30px;
 font-weight:600;
@@ -74,9 +63,6 @@ font-size:32px;
 
 text-shadow:0 0 15px rgba(255,255,255,0.9);
 }
-
-/* INPUT */
-
 .input-group{
 text-align:left;
 margin-bottom:22px;
@@ -109,9 +95,6 @@ input:focus{
 outline:none;
 transform:scale(1.03);
 }
-
-/* BUTTON */
-
 #btn{
 position:relative;
 overflow:hidden;
@@ -139,9 +122,6 @@ box-shadow:0 8px 20px rgba(255,79,122,0.5);
 transform:translateY(-4px) scale(1.03);
 box-shadow:0 15px 40px rgba(255,79,122,0.8);
 }
-
-/* shimmer effect */
-
 #btn::after{
 content:"";
 position:absolute;
@@ -164,9 +144,6 @@ transition:0.6s;
 #btn:hover::after{
 left:120%;
 }
-
-/* LOVE CIRCLE */
-
 #love{
 position:relative;
 
@@ -193,9 +170,6 @@ box-shadow:
 
 animation:pulse 2s infinite;
 }
-
-/* glowing ring */
-
 #love::before{
 content:"";
 position:absolute;
@@ -215,9 +189,6 @@ animation:ring 5s linear infinite;
 
 z-index:-1;
 }
-
-/* ANIMATIONS */
-
 @keyframes Bg{
 0%{background-position:0% 50%;}
 50%{background-position:100% 50%;}
